@@ -1,3 +1,3 @@
 def howareyou(name="friend"):
-    how = input(f"How are you, {name}? I am ")
+    how = input(f"Как ты?, {name}? Я ")
     return how
