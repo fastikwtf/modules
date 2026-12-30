@@ -1,4 +1,4 @@
-EC = "Enter code: "
-st = "Select total: "
-coc = "Card or cash: "
-dylc = "Do you Like Coffee?"
+EC = "Введи код: "
+st = "Выбери тотальую сумму: "
+coc = "Карта или наличные: "
+dylc = "Ты любишь кофе?"
